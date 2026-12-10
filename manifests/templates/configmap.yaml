@@ -29,6 +29,10 @@ data:
             href: https://backstage.morrisons.site
             icon: backstage.png
             description: Service catalog and dependency tracking
+        - Traefik:
+            href: https://traefik.morrisons.site
+            icon: traefik.png
+            description: Ingress routing dashboard
 
     - Monitoring:
         - Grafana:
